@@ -12510,6 +12510,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libhdrdynamic.so",
             ],
             shared_libs: [
+                "libhdrdynamic_shim",
                 "liblog",
                 "libsdm-color",
                 "libtinyxml2_1",
